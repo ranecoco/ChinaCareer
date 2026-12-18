@@ -1,6 +1,6 @@
 ---
 date: 2026-10-22
-update: 2026-11-17 10:23
+update: 2026-12-18 09:58
 title: 英语表达纠错记录
 tags: [English]
 categories: [  ]
@@ -12,6 +12,133 @@ place:
 recommend: false
 cover: img/auto_cover/f58b90194db1.svg
 ---
+
+## 2026-12-18
+
+### 速查
+
+| 原句 | 订正 |
+|---|---|
+| new log here | **Here is the new log.** |
+| I leave this one `...:294:7` cuz imu component didn't have this api. I think so | **I left this line `...:294:7` because I thought the IMU component didn't have this API.** |
+| NO  I'm using this configuration ... update your references | **No, I'm using these configuration files. Please update your references.** |
+| Try to fix that problem | **Please try to fix that problem.** / **Can you try to fix the touch issue?** |
+
+### 逐条
+
+#### 1. 「这是新的日志」
+
+❌ new log here
+
+✅ **Here is the new log.**
+
+- 英语更自然的语序是 `Here is ...`，不要把地点/指示词 `here` 放在句末。
+- 句首首字母要大写，句末加句号。
+
+#### 2. 「我留下这一行是因为我以为 IMU 组件没有这个 API」
+
+❌ I leave this one `...:294:7` cuz imu component didn't have this api. I think so
+
+✅ **I left this line `...:294:7` because I thought the IMU component didn't have this API.**
+
+- 描述过去做出的决定要用过去式：`leave` → `left`，`don't have` → `didn't have`。
+- `cuz` 是网络/口语缩写，技术沟通中写完整形式 `because`。
+- `imu` 和 `api` 都是首字母缩写，应写成 `IMU` 和 `API`。
+- `this one` 指代不明，代码位置用 `this line` 更准确。
+- `I think so` 放在句尾很笼统；把判断直接写成 `I thought ...`，语义更清楚，也不需要额外补一句。
+
+#### 3. 「请使用当前配置文件作为参考」
+
+❌ NO  I'm using this configuration ... update your references
+
+✅ **No, I'm using these configuration files. Please update your references.**
+
+- `NO` 全大写像是在喊叫；普通纠错或否定用 `No,`。
+- `No` 后面要加逗号，再接完整句子；原句 `NO` 后还有一个多余空格。
+- 指两个配置文件时用复数 `these configuration files` 更准确；如果保留单数，也要写成 `this configuration`。
+- `update your references` 是命令式，但直接要求显得生硬；加 `Please` 更礼貌，句末加句号。
+
+#### 4. 「请尝试修复这个问题」
+
+❌ Try to fix that problem
+
+✅ **Please try to fix that problem.** / **Can you try to fix the touch issue?**
+
+- 原句语法没有硬错误，但裸祈使句在协作沟通中略显生硬；加 `Please` 或用 `Can you ...?` 更自然礼貌。
+- 句末要加句号或问号。
+- 如果上下文里指的是前面一直在讨论的触摸问题，`the touch issue` 比泛泛的 `that problem` 更清楚。
+
+## 2026-12-17
+
+### 速查
+
+| 原句 | 订正 |
+|---|---|
+| why is that? | **Why does this happen?** / **What is causing this?** |
+
+### 逐条
+
+#### 1. 「为什么会这样？」
+
+❌ why is that?
+
+✅ **Why does this happen?** / **What is causing this?**
+
+- 句首首字母要大写：`why` → `Why`。
+- `Why is that?` 语法上成立，但太笼统；调试场景里 `Why does this happen?` 或 `What is causing this?` 更明确。
+- 原句已有问号，注意保持问号结尾，不要写成陈述句语调。
+
+## 2026-12-14
+
+### 速查
+
+| 原句 | 订正 |
+|---|---|
+| again， triggerred watch dog | **The watchdog triggered again.** / **The watchdog was triggered again.** |
+
+### 逐条
+
+#### 1. 「看门狗又触发了」
+
+> again， triggerred watch dog
+
+→ **The watchdog triggered again.** / **The watchdog was triggered again.**
+
+- 句首 `again` 要大写；但更自然的语序是把 `again` 放在句末。
+- `triggerred` 是拼写错误，正确是 `triggered`（只有一个 `r`）。
+- `watchdog` 在技术语境中是合成词，写成一个词；`watch dog` 不是这里要用的写法。
+- 原句缺少主语和限定词；`watchdog` 是可数名词，要说 `the watchdog`。`trigger` 可作不及物动词（`The watchdog triggered again.`），也可用被动（`The watchdog was triggered again.`）。
+
+## 2026-12-07
+
+### 速查
+
+| 原句 | 订正 |
+|---|---|
+| okay | **OK, please go ahead.** |
+| Okay, go ahead | **OK, go ahead.** / **Sure, go ahead.** |
+
+### 逐条
+
+#### 1. 「好的，请继续」
+
+> okay
+
+→ **OK, please go ahead.** / **Okay, go ahead.**
+
+- 句首单词要大写：单独成句时写 `Okay` 或 `OK`，不要写 `okay`。
+- 书面英语中 `OK` 是更通用的标准拼写，`okay` 偏口语和非正式；技术协作场景建议用 `OK`。
+- `OK` 本身语法没错，但只回一个词信息量不足；后面接动作时加逗号并补全，如 `OK, please go ahead.`，对方才能明确知道你已批准。
+
+#### 2. 「好的，去做吧」
+
+> Okay, go ahead
+
+→ **OK, go ahead.** / **Sure, go ahead.**
+
+- 句末缺句号：`go ahead` 后面要加 `.`。
+- `Okay` 的拼写和首字母大写都正确，但书面及技术协作场景 `OK` 更简洁通用，`Okay` 偏口语。
+- `go ahead` 本身很自然；想更明确可写 `Go ahead and make the change.` 或 `Please proceed.`
 
 ## 2026-11-17
 

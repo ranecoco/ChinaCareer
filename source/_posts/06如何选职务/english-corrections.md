@@ -1,6 +1,6 @@
 ---
 date: 2026-10-22
-update: 2026-12-25 17:33
+update: 2026-12-29 17:18
 title: 英语表达纠错记录
 tags: [English]
 categories: [  ]
@@ -12,6 +12,143 @@ place:
 recommend: false
 cover: img/auto_cover/f58b90194db1.svg
 ---
+
+## 2026-12-29
+
+### 速查
+
+| 原句 | 订正 |
+|---|---|
+| i use conda env audio, but this error ocured | **I'm using the `audio` conda environment, but this error occurred.** / **I'm using the `audio` conda environment, but I got this error.** |
+| okay, modified that according your suggest | **Okay, please apply your suggestion.** / **Okay, go ahead and make that change.** |
+| kActiveDps 60 degree velocity, Is there have something 直观些的度量，大概是怎么样的摇晃呢 | **For `kActiveDps = 60` (60°/s), is there a more intuitive metric? Roughly what kind of shaking does that correspond to?** |
+
+### 逐条
+
+#### 1. 「我用的是 audio 这个 conda 环境，但报了这个错」
+
+❌ i use conda env audio, but this error ocured
+
+✅ **I'm using the `audio` conda environment, but this error occurred.** / **I'm using the `audio` conda environment, but I got this error.**
+
+- 第一人称代词 `I` 永远大写；句首也要大写。
+- `conda env audio` → `the "audio" conda environment`：`env` 是 `environment` 的缩写，正式书面语写全词；环境名作定语放前面，并加定冠词 `the` 指向特定环境。
+- `ocured` 拼写错误，应为 `occurred`（双 `c` 双 `r`）。
+- 「正在使用某个环境」是持续状态，用现在进行时 `I'm using` 比一般现在时 `I use` 更贴合「这次跑脚本时正处在 audio 环境里」；「报错了」是刚发生的一次事件，用一般过去时 `this error occurred` 或更口语的 `I got this error`。
+
+#### 2. 「好的，按你的建议改一下吧」
+
+❌ okay, modified that according your suggest
+
+✅ **Okay, please apply your suggestion.** / **Okay, go ahead and make that change.**
+
+- 句首大写：`Okay`。
+- `according to` 是固定搭配，不能漏介词 `to`；`suggest` 是动词，此处需要名词 `suggestion`。
+- 表达「请按建议修改」是请求/祈使，动词用原形（`apply` / `modify`），不可用过去式 `modified`；`that` 指代偏模糊，用 `it` 或 `that change` 更明确，地道说法是 `apply your suggestion` 或 `go ahead and make that change`。
+- 若想表达「我已经按你的建议改好了」，才用过去时：`Okay, I've applied your suggestion.` / `Okay, I modified it according to your suggestion.`
+
+#### 3. 「`kActiveDps` 是 60 度/秒，有没有更直观的度量？大概对应怎样的摇晃？」
+
+❌ kActiveDps 60 degree velocity, Is there have something 直观些的度量，大概是怎么样的摇晃呢
+
+✅ **For `kActiveDps = 60` (60°/s), is there a more intuitive metric? Roughly what kind of shaking does that correspond to?**
+
+- `60 degree velocity` → `60 degrees per second` / `60°/s`：角速度单位是「度每秒」，不是「度」；`degree` 表具体度数要用复数 `degrees`，且不说 `degree velocity`。
+- `Is there have ...` 是典型 `there be` 与 `have` 混用：表示「有没有……」只能用 `Is there a ...?` 或 `Do you have a ...?`，二者不能叠加。
+- 逗号后直接接 `Is` 属于 comma splice（两个独立分句靠逗号硬接），且逗号后不该大写；应拆成两句，或改用分号/句号。
+- 「更直观的度量」→ `a more intuitive metric` / `a more intuitive way to measure it`；「大概对应怎样的摇晃」→ `roughly what kind of shaking does that correspond to`（`correspond to` 表示「对应于」）。中英混写时把中文问句一并译成英文整句，语义更完整。
+
+## 2026-12-28
+
+### 速查
+
+| 原句 | 订正 |
+|---|---|
+| Did I initial something wrong here? | **Did I initialize something wrong here?** / **Did I mess up the initialization here?** |
+| how to use that board, now the board is couldn't connect to the server / All the time, but couldn't find that code, help me fix that issue | **How do I use this board? Right now it can't connect to the server. It keeps printing that message, but I can't find the code — can you help me fix it?** |
+| this log | **Here is the log.** / **This is the log.** |
+| Is that definately tx to esprx io? | **Is that definitely TX to ESP RX?** / **So the module's TX goes to the ESP's RX pin, right?** |
+| How to judge the hardware could use AECMODEVOIPHIGHPERF or not? | **How can I tell whether the hardware supports `AEC_MODE_VOIP_HIGH_PERF`?** / **How do I determine whether the hardware can use `AEC_MODE_VOIP_HIGH_PERF`?** |
+| no no no, My mean is the real esp32's tx rx pin (is GPIO43 44), is must connect these io? or other is ok | **No, no — I mean the ESP32's hardware TX/RX pins (GPIO43/44). Do I have to connect to those pins, or are other GPIOs OK?** |
+| the 4g module have 3.3v DBG_RX DBG_TX is might be use for that, and supply switch i turned on already / running light is long shinming, the network light is flash | **The 4G module has 3.3V `DBG_RX` / `DBG_TX` pins — might those be used for this? I've already turned on the power switch. The run LED is steady on, and the network LED is blinking.** |
+
+### 逐条
+
+#### 1. 「我是不是这里初始化错了什么」
+
+❌ Did I initial something wrong here?
+
+✅ **Did I initialize something wrong here?** / **Did I mess up the initialization here?**
+
+- `initial` 是形容词/名词（「最初的」/「首字母」），不是动词；动词是 `initialize`（美式）/ `initialise`（英式）。`Did I ...` 后接动词原形，所以 `Did I initial` → `Did I initialize`。
+- `initialize something wrong` 可理解，但调试语境里 `get the initialization wrong` / `mess up the initialization` 更自然地道；句首大写、句末加问号。
+
+#### 2. 「这块板怎么用？现在连不上服务器，一直打那条日志，但找不到代码，帮我修」
+
+❌ how to use that board, now the board is couldn't connect to the server / All the time, but couldn't find that code, help me fix that issue
+
+✅ **How do I use this board? Right now it can't connect to the server. It keeps printing that message, but I can't find the code — can you help me fix it?**
+
+- `how to use ...` 不是完整疑问句（同前几天的规则：`how to do` 只能作宾语/主语），提问要补主语和助动词：`How do I use ...?`；首次提到的板子用 `this board`，不用 `that board`。
+- `the board is couldn't connect` 语法错误：一个句子不能同时有 `is` 和情态动词 `could`；描述当前状态用 `it can't connect to the server`（或 `it isn't able to connect`）。
+- `All the time` 单独成句不完整，要接到动作上：`It keeps printing that message all the time` / `It prints it repeatedly`。
+- `couldn't find that code` 可理解，但用 `I can't find where that log comes from` / `I can't find the code` 加主语 `I` 更清楚；`help me fix that issue` 前加 `can you` 或 `please` 更礼貌自然。
+- 多个独立句不要靠逗号硬接（comma splice），拆成数句并用问号/句号。
+
+#### 3. 「这是日志」
+
+❌ this log
+
+✅ **Here is the log.** / **This is the log.**
+
+- `this log` 只是名词短语，不是完整句；分享内容时用 `Here is ...` 最自然，也可用 `This is ...`；句首大写、句末加句号。
+
+#### 4. 「确认一下是模块 TX 接 ESP RX 吧」
+
+❌ Is that definately tx to esprx io?
+
+✅ **Is that definitely TX to ESP RX?** / **So the module's TX goes to the ESP's RX pin, right?**
+
+- `definately` 拼写错误，应为 `definitely`（`definite` + `-ly`）。
+- `esprx` 要拆成 `ESP RX` 两个词，`ESP` 作缩写大写；`tx` / `rx` 作为信号名通常大写 `TX` / `RX`。
+- 句末的 `io` 多余，说了 `RX pin` 就无需再加 `io`；若要指明是 GPIO，写 `RX GPIO` / `RX pin`。
+- 这是确认性是非问句，`Is that definitely ...?` 成立，但复核接线时用 `..., right?` 或 `So A goes to B, right?` 更自然；句首大写、句末加问号。
+
+#### 5. 「怎么判断硬件能不能用 `AEC_MODE_VOIP_HIGH_PERF`」
+
+❌ How to judge the hardware could use AECMODEVOIPHIGHPERF or not?
+
+✅ **How can I tell whether the hardware supports `AEC_MODE_VOIP_HIGH_PERF`?** / **How do I determine whether the hardware can use `AEC_MODE_VOIP_HIGH_PERF`?**
+
+- `how to ...` 不是完整疑问句（`how to do` 只能作宾语/主语，同第 2 条），提问要补主语和助动词：`How can I tell ...?` / `How do I determine ...?`。
+- 判断「是否支持」用 `whether ... or not`，但句尾已有 `or not` 时通常省略，直接 `whether the hardware supports ...` 更简洁；`judge` 偏「评判/裁定」，技术上的「判断能否支持」用 `tell` / `determine` / `check whether` 更自然。
+- 描述硬件当前具备的能力用一般现在时 `can use` / `supports`，不用过去/委婉的 `could use`；主语 `hardware` 为单数，`supports` 要加 `s`。
+- `AECMODEVOIPHIGHPERF` 是 C 枚举常量，应还原下划线写作 `AEC_MODE_VOIP_HIGH_PERF` 并用反引号包起来；句首大写、句末加问号。
+
+#### 6. 「我指的是 ESP32 硬件 TX/RX 脚（GPIO43/44），是不是必须接这几个，其他 GPIO 行不行」
+
+❌ no no no, My mean is the real esp32's tx rx pin (is GPIO43 44), is must connect these io? or other is ok
+
+✅ **No, no — I mean the ESP32's hardware TX/RX pins (GPIO43/44). Do I have to connect to those pins, or are other GPIOs OK?**
+
+- `My mean` → `I mean`：`mean` 是动词，主语用 `I`，不能用形容词性物主代词 `My`。
+- `the real esp32's tx rx pin` → `the ESP32's hardware TX/RX pins`：`ESP32`、`TX`、`RX` 大写；「硬件默认引脚」说 `hardware` / `default` pins 更自然，不用 `real`；两个脚用复数 `pins`。
+- `is must connect these io?` 不是合法疑问句：`must` 是情态动词，疑问句要倒装为 `Must I connect ...?`，更自然说 `Do I have to connect to ...?`；`connect` 后接 `to`；`io` 写作 `GPIOs` / `pins`。
+- `or other is ok` → `or are other GPIOs OK?`：一般疑问句要主谓倒装，`other` 后接复数名词 `GPIOs` / `pins`。
+- 多个独立句不要用逗号硬接（comma splice），拆成数句；`No no no` 书面语写作 `No, no —` 更清楚；句首大写、句末加标点。
+
+#### 7. 「4G 模块有 3.3V 的 DBG_RX / DBG_TX，能不能用？电源开关已打开，运行灯常亮、网络灯在闪」
+
+❌ the 4g module have 3.3v DBG_RX DBG_TX is might be use for that, and supply switch i turned on already / running light is long shinming, the network light is flash
+
+✅ **The 4G module has 3.3V `DBG_RX` / `DBG_TX` pins — might those be used for this? I've already turned on the power switch. The run LED is steady on, and the network LED is blinking.**
+
+- 主谓一致：`the 4G module have` → `the 4G module has`；`4G` 大写。
+- `is might be use for that` 语法不通：`might` 是情态动词，不能与 `is` 并用，后接动词原形；「被拿来用」用被动 `be used`：`might those be used for this?` 或 `can I use those for this?`。
+- `supply switch i turned on already` 缺主语且时态不当：`I've already turned on the power switch`（现在完成时表示「已经打开、现在生效」；`power switch` 比 `supply switch` 自然）。
+- `running light is long shinming` → `the run LED is steady on` / `stays lit`：`shinming` 拼写错误（`shining`），且中文「长亮」英语不说 `long shining`，常亮灯说 `steady on` / `solid on`；「运行灯」标准称 `run LED` / `status LED`。
+- `the network light is flash` → `the network LED is blinking` / `flashing`：`is` 后要用 `-ing` 形式，不能用动词原形 `flash`。
+- 多个独立句拆分，不用逗号硬接（comma splice）；句首大写、句末加标点。
 
 ## 2026-12-25
 
